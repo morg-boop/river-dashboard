@@ -1,46 +1,46 @@
 {
   "site_name": "Colorado River near Cisco, UT",
   "monitoring_location_id": "USGS-09180500",
-  "report_date": "2026-12-05",
-  "generated_at": "2026-12-06T21:03:52.840572+00:00",
+  "report_date": "2026-12-06",
+  "generated_at": "2026-12-08T02:46:02.380858+00:00",
   "window_days": 0,
   "start_year": 1975,
-  "daily_mean_flow": 2680.0,
-  "rank_same_date_only": 39,
+  "daily_mean_flow": 2550.0,
+  "rank_same_date_only": 42,
   "n_years_in_sample": 52,
   "n_observations": 51,
-  "rank_in_window": 39,
-  "percentile": 25.5,
-  "median": 3400.0,
-  "mean": 3685.1,
-  "min": 2050.0,
-  "max": 7220.0,
-  "std": 1215.5,
-  "pct_diff_from_median": -21.2,
+  "rank_in_window": 42,
+  "percentile": 19.6,
+  "median": 3410.0,
+  "mean": 3656.3,
+  "min": 2030.0,
+  "max": 7140.0,
+  "std": 1175.7,
+  "pct_diff_from_median": -25.2,
   "badge": {
-    "label": "Near Normal",
-    "emoji": "🟢"
+    "label": "Below Normal",
+    "emoji": "🟠"
   },
   "since_megadrought": {
     "n_years_in_sample": 27,
     "n_observations": 26,
-    "rank_in_window": 17,
-    "percentile": 38.5,
-    "median": 3110.0,
-    "mean": 3090.4,
-    "min": 2050.0,
-    "max": 4380.0,
-    "std": 658.9,
-    "pct_diff_from_median": -13.8,
+    "rank_in_window": 20,
+    "percentile": 26.9,
+    "median": 3010.0,
+    "mean": 3056.9,
+    "min": 2030.0,
+    "max": 4220.0,
+    "std": 620.4,
+    "pct_diff_from_median": -15.3,
     "badge": {
       "label": "Near Normal",
       "emoji": "🟢"
     },
     "baseline_start_year": 2000
   },
-  "narrative": "December 5's mean discharge at the Cisco gauge was 2,680 CFS, placing it in the 26th percentile of all December 5 readings since 1975. 38 of the past 51 years recorded a higher flow on this date. Discharge is 21% below the historical median for this time of year. Compared with only the years since 2000, December 5 ranks in the 38th percentile and is 14% below that more recent median.",
+  "narrative": "December 6's mean discharge at the Cisco gauge was 2,550 CFS, placing it in the 20th percentile of all December 6 readings since 1975. 41 of the past 51 years recorded a higher flow on this date. Discharge is 25% below the historical median for this time of year. Compared with only the years since 2000, December 6 ranks in the 27th percentile and is 15% below that more recent median.",
   "current_conditions": {
     "flow": 2560.0,
-    "timestamp": "2026-12-06T20:00:00+00:00"
+    "timestamp": "2026-12-08T02:00:00+00:00"
   }
 }
