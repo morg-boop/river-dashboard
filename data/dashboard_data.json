@@ -1,46 +1,46 @@
 {
   "site_name": "Colorado River near Cisco, UT",
   "monitoring_location_id": "USGS-09180500",
-  "report_date": "2026-12-21",
-  "generated_at": "2026-12-22T19:47:54.978136+00:00",
+  "report_date": "2026-12-22",
+  "generated_at": "2026-12-23T19:26:41.127915+00:00",
   "window_days": 0,
   "start_year": 1975,
-  "daily_mean_flow": 2090.0,
-  "rank_same_date_only": 49,
+  "daily_mean_flow": 2240.0,
+  "rank_same_date_only": 45,
   "n_years_in_sample": 52,
   "n_observations": 51,
-  "rank_in_window": 49,
-  "percentile": 5.9,
-  "median": 3280.0,
-  "mean": 3441.6,
-  "min": 1750.0,
-  "max": 6640.0,
-  "std": 1163.1,
-  "pct_diff_from_median": -36.3,
+  "rank_in_window": 45,
+  "percentile": 11.8,
+  "median": 3380.0,
+  "mean": 3434.3,
+  "min": 1690.0,
+  "max": 6580.0,
+  "std": 1133.8,
+  "pct_diff_from_median": -33.7,
   "badge": {
-    "label": "Much Below Normal",
-    "emoji": "🔴"
+    "label": "Below Normal",
+    "emoji": "🟠"
   },
   "since_megadrought": {
     "n_years_in_sample": 27,
     "n_observations": 26,
-    "rank_in_window": 25,
-    "percentile": 7.7,
-    "median": 2610.0,
-    "mean": 2899.6,
-    "min": 1910.0,
-    "max": 4320.0,
-    "std": 759.1,
-    "pct_diff_from_median": -19.9,
+    "rank_in_window": 22,
+    "percentile": 19.2,
+    "median": 2730.0,
+    "mean": 2928.5,
+    "min": 1870.0,
+    "max": 4700.0,
+    "std": 788.6,
+    "pct_diff_from_median": -17.9,
     "badge": {
-      "label": "Much Below Normal",
-      "emoji": "🔴"
+      "label": "Below Normal",
+      "emoji": "🟠"
     },
     "baseline_start_year": 2000
   },
-  "narrative": "December 21's mean discharge at the Cisco gauge was 2,090 CFS, placing it in the 6th percentile of all December 21 readings since 1975. 48 of the past 51 years recorded a higher flow on this date. Discharge is 36% below the historical median for this time of year. Compared with only the years since 2000, December 21 ranks in the 8th percentile and is 20% below that more recent median.",
+  "narrative": "December 22's mean discharge at the Cisco gauge was 2,240 CFS, placing it in the 12th percentile of all December 22 readings since 1975. 44 of the past 51 years recorded a higher flow on this date. Discharge is 34% below the historical median for this time of year. Compared with only the years since 2000, December 22 ranks in the 19th percentile and is 18% below that more recent median.",
   "current_conditions": {
-    "flow": 2290.0,
-    "timestamp": "2026-12-22T19:00:00+00:00"
+    "flow": 2310.0,
+    "timestamp": "2026-12-23T19:00:00+00:00"
   }
 }
